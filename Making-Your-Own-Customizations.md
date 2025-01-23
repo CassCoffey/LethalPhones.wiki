@@ -61,3 +61,6 @@
 ![image](https://github.com/user-attachments/assets/8c3a8e56-5115-40d0-937f-8e5bc84fb15a)
 
 * This file can now be used in a BepinEx plugin. To use it locally, create a new folder in your BepInEx/plugins folder and place the new ".phoneCustom" file inside.
+* For uploading to Thunderstore, follow the [Package Format Documentation](https://thunderstore.io/c/lethal-company/create/docs/). Thunderstore requires you to additionally have a README, icon, and manifest.
+
+![image](https://github.com/user-attachments/assets/26da8136-60a3-4548-8049-f38cccb1b147)
