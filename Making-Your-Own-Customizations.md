@@ -1,5 +1,5 @@
 # Project Setup
-* Make a new HDRP project in Unity 2022.3.9f1.
+* Make a new HDRP project in [Unity 2022.3.9f1](https://unity.com/releases/editor/whats-new/2022.3.9).
 
 ![Tutorial_01](https://github.com/user-attachments/assets/f348ccf2-5a3f-43d4-b6b7-f77180be675f)
 
