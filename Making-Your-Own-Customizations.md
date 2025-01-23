@@ -37,7 +37,7 @@
 # Making a Charm
 * For LethalPhones, a charm is a GameObject that is loaded into a Phone's 'CharmAttach' point. In the 'CustomizationExample' scene there is a phone called 'CharmHolder' that you can use for creating your own.
 * In the children of 'CharmHolder' there is a 'CharmAttach' empty, this is where you will be adding your GameObject. There is already a 'Example_Charm' prefab there to show you an example. You can edit that or delete it.
-* After positioning your charm properly within 'CharmAttach', rename it. Charm names must contain "_Charm" at the end, so if I wanted to make a HoardingBug charm, I would call it "HoardingBug_Charm".
+* After positioning your charm properly within 'CharmAttach', rename your charm. Charm names must contain "_Charm" at the end, so if I wanted to make a HoardingBug charm, I would call it "HoardingBug_Charm".
 * Drag your custom Charm into the 'Customizations' folder to make a prefab based on it.
 
 # Making a Ringtone
