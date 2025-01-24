@@ -17,6 +17,7 @@
 
 ![Tutorial_04](https://github.com/user-attachments/assets/dd7830b5-dfbc-440c-be6d-89fd5840aae1)
 
+* You will need Git installed if you don't have it already, follow the guide [here](https://github.com/git-guides/install-git).
 * You will also need the Unity Asset Bundle Browser. Click on Window -> Package Manager.
 * Press the '+' button on the top left of the Package Manager and select "Add package from git URL…".
 * Enter `https://github.com/Unity-Technologies/AssetBundles-Browser.git` as the url and let it download.
