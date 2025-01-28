@@ -3,7 +3,7 @@
 
 ![Tutorial_01](https://github.com/user-attachments/assets/f348ccf2-5a3f-43d4-b6b7-f77180be675f)
 
-* Download the latest customization example unitypackage from [releases](https://github.com/CassCoffey/LethalPhones/releases).
+* Download the latest 'scoops.LethalPhonesCustomizationExample.unitypackage' from [releases](https://github.com/CassCoffey/LethalPhones/releases).
 * In your new Unity project, click on Assets -> Import Package -> Custom Package.
 
 ![Tutorial_02](https://github.com/user-attachments/assets/59022577-a6cd-49c9-9b8d-78fdc4a5d547)
@@ -28,6 +28,7 @@
 
 
 # Making a Skin
+* Download the latest 'LethalPhonesTexturingResources.zip' from [releases](https://github.com/CassCoffey/LethalPhones/releases) if you want a style guide and some texture examples/layouts!
 * For LethalPhones, a Skin is a prefab of the phone with your own custom materials applied. In the 'CustomizationExample' scene there is a phone prefab called "Example_Skin" that you can use for creating your own.
 * First, right click 'Example_Skin' in the hierarchy and unpack it by going to Prefab -> Unpack Completely.
 * Now you are free to change any materials on the Phone object. The Materials folder has the base materials that you can change, but you can also replace them with your own if needed. Phone skins can use any natively available Unity Shaders, and any textures that you add to the project.
